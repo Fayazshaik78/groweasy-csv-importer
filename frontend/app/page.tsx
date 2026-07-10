@@ -150,7 +150,7 @@ export default function Home() {
           <div className="animate-card" style={{ animationDelay: '0.2s' }}>
             <div style={{ display: 'flex', gap: '20px', marginBottom: '30px' }}>
               <div style={{ flex: 1, background: 'linear-gradient(135deg, #064e3b, #022c22)', padding: '25px', borderRadius: '18px', border: '1px solid #059669', boxShadow: '0 10px 20px rgba(0,0,0,0.2)' }}>
-                <p style={{ margin: 0, color: '#34d399', fontSize: '14px', fontWeight: '600', uppercase: 'true' }}>Success Metrics</p>
+                <p style={{ margin: 0, color: '#34d399', fontSize: '14px', fontWeight: '600', textTransform: 'uppercase' }}>Success Metrics</p>
                 <h3 style={{ margin: '8px 0 0 0', fontSize: '36px', color: '#ffffff', fontWeight: '800' }}>{totalImported} <span style={{fontSize: '16px', fontWeight: '400', color: '#a7f3d0'}}>leads loaded</span></h3>
               </div>
               <div style={{ flex: 1, background: 'linear-gradient(135deg, #78350f, #451a03)', padding: '25px', borderRadius: '18px', border: '1px solid #d97706', boxShadow: '0 10px 20px rgba(0,0,0,0.2)' }}>
